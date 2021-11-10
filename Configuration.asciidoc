@@ -1,0 +1,27 @@
+This program is configured by environment variables.
+
+|===
+|Environment Variable |Required |Details
+
+|DISCORD_TOKEN
+|✔
+|The token used to authenticate as the bot user with Discord.
+
+|MUSICBOT_PREFIX
+|❌
+|The prefix to use for bot commands. If you have this set to a '!',
+then you would run a command like so: `!stop`.
+Defaults to '~'.
+
+|RUST_LOG
+|❌
+|The log level to use for this bot. Don't set unless told to.
+|===
+
+These can be defined normally or through an `.env` file located in the current
+directory. An example `.env` file is shown below:
+
+[source]
+----
+DISCORD_TOKEN=sfiohuf9uh9f8h9038ryhpofih0fs.dfjs0f
+----
